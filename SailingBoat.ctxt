@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=SailingBoat
+comment0.text=\r\n\ Question\ 1(c)(i\ part\ 1)\r\n\ A\ sailing\ boat\ that\ can\ be\ manipulated\ and\ drawn\ on\ a\ canvas.\r\n\r\n\ @author\ Ryan\ Le\ Roux\r\n\ @version\ 1.0\r\n
+comment1.params=childXPosition\ childYPosition\ newMastHeight\ newMastWidth
+comment1.target=SailingBoat(int,\ int,\ int,\ int)
+comment1.text=\r\n\ Question\ 1(c)(i\ part\ 2)\r\n\ Constructor\ for\ objects\ of\ class\ SailingBoat\r\n\ that\ expects\ x\ and\ y\ coordinates\ for\ the\ sail\ boat\r\n\ \r\n\ @param\ childXPosition\ starting\ x-coordinate\ of\ the\ sail\ boat\r\n\ @param\ childYPosition\ starting\ y-coordinate\ of\ the\ sail\ boat\r\n
+comment2.params=
+comment2.target=java.lang.String\ toString()
+comment2.text=\r\n\ Question\ 1(c)(ii)\r\n\ This\ method\ overrides\ the\ toString\ method\ in\r\n\ this\ class's\ super\ class,\ 'boat',\r\n
+comment3.params=
+comment3.target=void\ draw()
+comment3.text=\r\n\ Question\ 1(c)(iii)\r\n\ This\ method\ overrides\ the\ draw()\ method\ in\ the\r\n\ Boat\ class,\ but\ uses\ draw()\ from\ Boat\ and\ adds\ it's\r\n\ own\ implementation\ to\ create\ layered\ polygon\ objects\r\n\ to\ create\ a\ hull\ and\ mast.\r\n
+numComments=4

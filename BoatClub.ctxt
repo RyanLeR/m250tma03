@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=BoatClub
+comment0.text=\r\n\ Question\ 1(b)\r\n\ This\ class\ produces\ the\ BoatClass\ object\ that\ will\ be\ used\r\n\ to\ hold\ and\ track\ a\ collection\ of\ boats\ for\ a\ boat\ club.\r\n\r\n\ @author\ Ryan\ Le\ Roux\r\n\ @version\ 1.0\r\n
+comment1.params=
+comment1.target=BoatClub()
+comment1.text=\r\n\ Question\ 1(b)(i)\ part\ 2\r\n\ The\ constructor\ creates\ BoatClub\ objects\ and\ initialises\r\n\ an\ empty\ HashSet<>\ object\ that\ later\ will\ contain\r\n\ Boat\ objects.\r\n
+comment2.params=newBoat
+comment2.target=void\ addBoat(Boat)
+comment2.text=\r\n\ Question\ 1(b)(ii)\r\n\ This\ method\ allows\ addition\ of\ a\ new\ boat\ object\ \r\n\ to\ the\ HashSet\ 'boats'.\r\n\ \r\n\ @param\ newBoat\ input\ the\ boat\ object\ to\ be\ added\ to\ 'boats'\r\n
+comment3.params=
+comment3.target=void\ displayBoats()
+comment3.text=\r\n\ Question\ 1(b)(iii)\r\n\ This\ method\ displays\ a\ list\ of\ boats,\ one\r\n\ per\ line\ using\ the\ Boat\ class'\ custom\ toString\r\n\ method\ as\ opposed\ to\ the\ Object\ super\ class'\r\n\ toString\ method,\ the\ former\ being\ chosen\ at\ run-time.\r\n
+numComments=4
